@@ -1,0 +1,1 @@
+Each time you work on the project, record the date, number of hours you worked, your name, and what you worked on.
