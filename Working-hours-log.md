@@ -3,7 +3,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |Date|Hours|Team member|What I worked on|
 |:----:|:-----:|:-----------:|----------------|
 |01/27|2|Maria|Revised the boolean search tutorial, looked at scikit-learn API to include one character words in the results. I first thought that had to do with stopwords but then got it.|
-|||||
+|01/29|4|Pietari|Read book chapter 1, revised the boolean search tutorial. Added try/except block to handle the cases when you enter an unknown word. I couldn't make it work properly with logical operators when the query includes an unknown word. The program now returns ”No matches” whenever the query includes an unknown word.|
 |||||
 |||||
 |||||
