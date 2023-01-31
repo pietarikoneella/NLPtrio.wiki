@@ -6,7 +6,8 @@ Each time you work on the project, record the date, number of hours you worked, 
 |01/27|2|Maria|Revised the boolean search tutorial, looked at scikit-learn API to include one character words in the results. I first thought that had to do with stopwords but then got it.|
 |01/29|4|Pietari|Read book chapter 1, revised the boolean search tutorial. Added try/except block to handle the cases when you enter an unknown word. I couldn't make it work properly with logical operators when the query includes an unknown word. The program now returns ”No matches” whenever the query includes an unknown word.|
 |01/29|4|Maria|Worked on sub-task #5 functionality. I think the code works to some extent but I have a feeling this could be done in a more simple and elegant way.|
-|01/30|20 mins.|Maria and Sofia|Discussed and solved some issues relating to yesterday's code. Task 2 is completed.|
+|01/30|1|Sofia|Task 2 is completed.|
+|01/30|20 mins.|Maria and Sofia|Discussed and solved some issues relating to yesterday's code.|
 |01/30|3|Maria|Tried to figure out how to make queries of the type "NOT word_not_in_documents" give a 100 % match instead of "no matches".|
 |||||
 |||||
