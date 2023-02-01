@@ -9,6 +9,6 @@ Each time you work on the project, record the date, number of hours you worked, 
 |01/30|1|Sofia|Task 2 is completed.|
 |01/30|20 mins.|Maria and Sofia|Discussed and solved some issues relating to yesterday's code.|
 |01/30|3|Maria|Tried to figure out how to make queries of the type "NOT word_not_in_documents" give a 100 % match instead of "no matches".|
-|||||
+|02/01|2|Maria|Added the option to choose between two search methods. Rearranged the code into functions. Left the user interface in main.|
 |||||
 |||||
