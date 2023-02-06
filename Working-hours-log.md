@@ -11,4 +11,8 @@ Each time you work on the project, record the date, number of hours you worked, 
 |01/30|3|Maria|Tried to figure out how to make queries of the type "NOT word_not_in_documents" give a 100 % match instead of "no matches".|
 |02/01|2|Maria|Added the option to choose between two search methods. Rearranged the code into functions. Left the user interface in main.|
 |02/02|3|Pietari|Added tf-idf search functionality.|
+|||Sofia||
+|02/06|3|Maria|Rearranged the code a bit, moved the query loop into the choose search method loop. Tested using different search options.|
+|||||
+|||||
 |||||
