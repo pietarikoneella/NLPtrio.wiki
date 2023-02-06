@@ -14,6 +14,6 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/04|6|Sofia|Added stemming an exact match search options. Output issues are to be completed.|
 |02/05|2|Sofia|Output issues are completed.|
 |02/06|3|Maria|Rearranged the code a bit, moved the query loop into the choose search method loop. Tested using different search options.|
-|||||
+|02/06|2|Maria|Continued and made a separate function for printing so that all printouts look the same. Removed overlapping prints.|
 |||||
 |||||
