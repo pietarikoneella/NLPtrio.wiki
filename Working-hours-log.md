@@ -15,5 +15,5 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/05|2|Sofia|Output issues are completed.|
 |02/06|3|Maria|Rearranged the code a bit, moved the query loop into the choose search method loop. Tested using different search options.|
 |02/06|2|Maria|Continued and made a separate function for printing so that all printouts look the same. Removed overlapping prints.|
-|||||
+|02/07|1|Maria|Looked at this week's material. Added our data to the new flask_search.py file by import. Commented away the text-based UI from the imported file.|
 |||||
