@@ -18,7 +18,9 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/07|1|Maria|Looked at this week's material. Added our data to the new flask_search.py file by import. Commented away the text-based UI from the imported file.|
 |02/08|.5|Maria|Added separate getter functions for article titles and texts.|
 |||||
+|02/09|4|Maria|Tried to work on the Boolean search not statements and with queries that have no matches in the documents. This was very time consuming. Tested with different kinds of queries with own document sentences.|
 |||||
+|02/10|4|Maria|Kept on working on making more Boolean query options available. Managed to get things ahead some. There is still need for more test queries before it's time to merge the code.|
 |||||
 |||||
 |||||
