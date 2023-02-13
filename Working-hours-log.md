@@ -22,7 +22,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |||||
 |02/10|4|Maria|Kept on working on making more Boolean query options available. Managed to get things ahead some. There is still need for more test queries before it's time to merge the code.|
 |||||
-|||||
+|02/13|2|Maria|Communicated with our group, familiarized myself with flask and how to show stuff on a web page. Made a branch with a very simple way of showing Boolean search results.|
 |||||
 |||||
 |||||
