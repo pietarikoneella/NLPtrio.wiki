@@ -18,9 +18,13 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/07|1|Maria|Looked at this week's material. Added our data to the new flask_search.py file by import. Commented away the text-based UI from the imported file.|
 |02/08|.5|Maria|Added separate getter functions for article titles and texts.|
 |||||
+|02/09|8|Sofia|Created html files. Now we have welcome page, page with the search method options and 2 search pages: 1 for Boolean and 1 for td_idf search. But functions in the main code for these pages are not created yet. So program doesn't work with the flask. Will return to this task tomorrow.|
+|||||
 |02/09|4|Maria|Tried to work on the Boolean search not statements and with queries that have no matches in the documents. This was very time consuming. Tested with different kinds of queries with own document sentences.|
 |||||
 |02/10|4|Maria|Kept on working on making more Boolean query options available. Managed to get things ahead some. There is still need for more test queries before it's time to merge the code.|
+|||||
+|02/10|2|Sofia| The functions in the main code for html pages are created. So program works with the flask.|
 |||||
 |02/13|2|Maria|Communicated with our group, familiarized myself with flask and how to show stuff on a web page. Made a branch with a very simple way of showing Boolean search results.|
 |||||
