@@ -28,5 +28,5 @@ Each time you work on the project, record the date, number of hours you worked, 
 |||||
 |02/13|2|Maria|Communicated with our group, familiarized myself with flask and how to show stuff on a web page. Made a branch with a very simple way of showing Boolean search results.|
 |||||
-|||||
+|02/13–14|6|Pietari|Built on Maria's work and completed the search elements. Used parts of existing code to made it work with stem/exact match search. Also experimented with "Show more" buttons but couldn't make them work properly.|
 |||||
