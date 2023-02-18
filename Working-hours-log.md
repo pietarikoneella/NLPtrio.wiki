@@ -26,5 +26,8 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/14|.2|Maria|Fixed the issue caused by one missed "if" in my last minute Jinja fix.|
 |02/16|5|Pietari|I wrote a program that extracts the names, ratings etc. of the 250 movies in www.imdb.com/chart/top/, as well as the links to each movie's own web page. I planned that the program would then extract text from the "Storyline" section of each page, and use that text to extract themes for each movie. However, trying to access an individual movie's page gives a 403 Forbidden error.|
 |02/17|3.5|Pietari|Wrote a program that extracts the "Plot" section of a Wikipedia article and extracts themes out of it.|
+|02/18|2|Pietari|Made a theme-extracting version of our flask search program.|
+|||||
+|||||
 |||||
 |||||
