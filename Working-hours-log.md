@@ -27,7 +27,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/16|5|Pietari|I wrote a program that extracts the names, ratings etc. of the 250 movies in www.imdb.com/chart/top/, as well as the links to each movie's own web page. I planned that the program would then extract text from the "Storyline" section of each page, and use that text to extract themes for each movie. However, trying to access an individual movie's page gives a 403 Forbidden error.|
 |02/17|3.5|Pietari|Wrote a program that extracts the "Plot" section of a Wikipedia article and extracts themes out of it.|
 |02/18|2|Pietari|Made a theme-extracting version of our flask search program.|
-|||||
-|||||
+|02/18|3|Maria|Started working on plots|
+|02/19|6|Maria|Continued working. All in all, changed the code so that we now extract only five themes per article and the extraction and plot is only done for the first three search results. This makes the program faster. Made the function that makes the plots based on the extracted themes and stores them in static. The plots show the five extracted themes of top three search results. That is why I did not make the program to remove plots. Later, we could write a function that checks whether the plot for an article already exists in static.|
 |||||
 |||||
