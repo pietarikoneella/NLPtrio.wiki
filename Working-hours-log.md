@@ -29,5 +29,5 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/18|2|Pietari|Made a theme-extracting version of our flask search program.|
 |02/18|3|Maria|Started working on plots|
 |02/19|6|Maria|Continued working. All in all, changed the code so that we now extract only five themes per article and the extraction and plot is only done for the first three search results. This makes the program faster. Made the function that makes the plots based on the extracted themes and stores them in static. The plots show the five extracted themes of top three search results. That is why the program doesn't remove plots. Later, we could write a function that checks whether the plot for an article already exists in static.|
-|||||
+|02/20|15 mins.|Maria|Made plot labels look better|
 |||||
