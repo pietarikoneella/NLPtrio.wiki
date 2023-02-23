@@ -33,7 +33,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/20|2|Maria|Tested the index_documents_from_text_file with the 1000 articles. Modified the regular expression to catch all the article titles. The code used for comparison with the text file is in a separate branch. Made the appropriate correction directly to main.|
 |02/20|1|Everyone|Planned the final project.|
 |02/21|2|Maria|Made some plots show on the page, removed extra space from article titles.|
-|||||
+|02/23|5|Maria|Worked on setting up UI. It has been challenging to pass the info needed to the dynamic movie page.|
 |||||
 |||||
 |||||
