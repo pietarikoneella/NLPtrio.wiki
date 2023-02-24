@@ -38,5 +38,5 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/23|1|Sofia|Finished and puled to the adding_plot branch the code that removes names from the articles. When we have text from IMDB, I will put this part of code to the main program for our final project.|
 |02/23|5|Maria|Worked on setting up UI. It has been challenging to pass the info needed to the dynamic movie page.|
 |02/23|5|Maria|Continued setting up UI with toy examples for documents. Made a Movie class in order to more easily handle creating dynamic, individual movie pages. In the end got the individual movie pages working with toy examples.|
-|||||
+|02/24|2|Maria|Fixed a problem with imports caused by a file being named __init__.py. Created a separate file for our functions. Added imports to the flask file and the function file. The program layout can now be used.|
 |||||
