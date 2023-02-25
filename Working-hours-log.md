@@ -32,7 +32,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/20|15 mins.|Maria|Made plot labels look better|
 |02/20|2|Maria|Tested the index_documents_from_text_file with the 1000 articles. Modified the regular expression to catch all the article titles. The code used for comparison with the text file is in a separate branch. Made the appropriate correction directly to main.|
 |02/20|1|Everyone|Planned the final project.|
-|02/21|5|Sofia|Was trying to make links for each article so by clicking on the link you can see all the content. Did not work out. Next week Maris will try to finish the idea with the links.|
+|02/21|5|Sofia|Was trying to make links for each article so by clicking on the link you can see all the content. Did not work out. Next week Maria will try to finish the idea with the links.|
 |02/21|2|Maria|Made some plots show on the page, removed extra space from article titles.|
 |02/22|4|Sofia|Was working on removing names from articles so that I can add this code to the final project for doing theme extraction. Did not finish to to that.|
 |02/23|1|Sofia|Finished and puled to the adding_plot branch the code that removes names from the articles. When we have text from IMDB, I will put this part of code to the main program for our final project.|
