@@ -40,6 +40,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/23|5|Maria|Continued setting up UI with toy examples for documents. Made a Movie class in order to more easily handle creating dynamic, individual movie pages. In the end got the individual movie pages working with toy examples.|
 |02/24|2|Maria|Fixed a problem with imports caused by a file being named __init__.py. Created a separate file for our functions. Added imports to the flask file and the function file. The program layout can now be used.|
 |02/25|2|Pietari|Tried to make the IMDB text mining program extract a movie's storyline and link to synopsis page, but didn't manage to make Beautiful Soup find the right tags.|
+|02/25|2|Sofia|Managed to sort movies by its rating. In future this code will be added to the main program to sort results by rating.|
 |02/26|2|Maria|Added buttons to index.html. With these, the user can choose between search methods.|
 |||||
 |||||
