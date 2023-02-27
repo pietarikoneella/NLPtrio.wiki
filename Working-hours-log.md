@@ -42,5 +42,6 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/25|2|Pietari|Tried to make the IMDB text mining program extract a movie's storyline and link to synopsis page, but didn't manage to make Beautiful Soup find the right tags.|
 |02/25|2|Sofia|Managed to sort movies by its rating. In future this code will be added to the main program to sort results by rating.|
 |02/26|2|Maria|Added buttons to index.html. With these, the user can choose between search methods.|
+|02/26|3|Pietari|Made the mining program extract text from a movie's plot page rather than the movie's main page. Stored movie synopses and themes in text files.|
 |||||
 |||||
