@@ -43,5 +43,5 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/25|2|Sofia|Managed to sort movies by its rating. In future this code will be added to the main program to sort results by rating.|
 |02/26|2|Maria|Added buttons to index.html. With these, the user can choose between search methods.|
 |02/26|3|Pietari|Made the mining program extract text from a movie's plot page rather than the movie's main page. Stored movie synopses and themes in text files.|
-|||||
+|02/27|12|Maria|Worked on layout, communicated with group, made things visible on the webpage, fixed issues, included Sofia's code to extract themes, added theme plot to movie page. Experimented with highlighting the search word.|
 |||||
