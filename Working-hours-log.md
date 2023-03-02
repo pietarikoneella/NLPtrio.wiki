@@ -45,7 +45,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/26|3|Pietari|Made the mining program extract text from a movie's plot page rather than the movie's main page. Stored movie synopses and themes in text files.|
 |02/27|12|Maria|Worked on layout, communicated with group, made things visible on the webpage, fixed issues, included Sofia's code to extract themes, added theme plot to movie page. Experimented with highlighting the search word.|
 |02/27|8|Pietari|Worked on search functions, stored movie data in a text file, communicated with group, fixed problems.|
-|03/02|5|Maria|Add error handling to the search, added a show all movie button, worked on highlighting the query words. Ended up showing these on the result list instead of individual movie page.|
+|03/02|5|Maria|Improved error handling on the search, added a show all movies button, worked on highlighting the query words. Ended up showing these on the result list instead of individual movie page.|
 |||||
 |||||
 |||||
