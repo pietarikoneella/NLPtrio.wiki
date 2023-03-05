@@ -43,9 +43,12 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/25|2|Sofia|Managed to sort movies by its rating. In future this code will be added to the main program to sort results by rating.|
 |02/26|2|Maria|Added buttons to index.html. With these, the user can choose between search methods.|
 |02/26|3|Pietari|Made the mining program extract text from a movie's plot page rather than the movie's main page. Stored movie synopses and themes in text files.|
+|02/26|2|Sofia|Found the problem, why synopsis can’t be expected from each movie page. Manage to solve the problem for 45 movies, so for this moment we have 45 extracted synopsis.|
 |02/27|12|Maria|Worked on layout, communicated with group, made things visible on the webpage, fixed issues, included Sofia's code to extract themes, added theme plot to movie page. Experimented with highlighting the search word.|
 |02/27|8|Pietari|Worked on search functions, stored movie data in a text file, communicated with group, fixed problems.|
+|02/27|10|Sofia|Fixed extracting and decoding problem. Manage to extract synopses from 179 URLs out of 250. Extracted summary text from those urls, that do not have synopsis. Added function that removes names from the synopses for theme extraction.|
 |03/02|5|Maria|Improved error handling on the search, added a show all movies button, worked on highlighting the query words. Ended up showing these on the result list instead of individual movie page.|
+|03/04|9|Sofia|Manage to extract synopsis from leftover urls. Also extracted small summary text for each of movie. It will be shown in result page. Also extracted pictures URLs from movie pages in IMDB. Those pictures will be added to the individual movie page. Tried to add them in the function and flask program, but haven’t checked yet how this works.|
 |||||
 |||||
 |||||
