@@ -49,7 +49,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |02/27|10|Sofia|Fixed extracting and decoding problem. Manage to extract synopses from 179 URLs out of 250. Extracted summary text from those urls, that do not have synopsis. Added function that removes names from the synopses for theme extraction.|
 |03/02|5|Maria|Improved error handling on the search, added a show all movies button, worked on highlighting the query words. Ended up showing these on the result list instead of individual movie page.|
 |03/04|9|Sofia|Manage to extract synopsis from leftover urls. Also extracted small summary text for each of movie. It will be shown in result page. Also extracted pictures URLs from movie pages in IMDB. Those pictures will be added to the individual movie page. Tried to add them in the function and flask program, but haven’t checked yet how this works.|
-|||||
+|03/07|3|Pietari|Diagnosed and fixed an IndexError in extract-all-texts branch. Also fixed a NameError and encoding error.|
 |||||
 |||||
 |||||
