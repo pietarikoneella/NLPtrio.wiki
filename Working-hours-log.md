@@ -53,5 +53,5 @@ Each time you work on the project, record the date, number of hours you worked, 
 |03/08|4|Pietari|Added informative text to the user interface. Removed tags from synopses. Made themes shown in search results and movie pages. Initially wrong themes were shown for the movies, which was a result of proper name removal having meddled with some of the <(/)synopsis> tags. I fixed the problem by modifying regex so that it also recognizes the broken tags.|
 |03/10|2|Sofia|Added stemming and exact match search options in the program.|
 |03/10|2|Maria|Adjusted layout, made a preliminary show more option for individual movie page, did some debugging.|
-|||||
+|03/10|2|Maria|Found the reason for Boolean search not working and fixed it. Made highlighting work for searches with more than one search words as well as taking into account uppercase words.|
 |||||
