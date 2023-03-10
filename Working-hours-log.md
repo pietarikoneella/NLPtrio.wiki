@@ -51,6 +51,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |03/04|9|Sofia|Manage to extract synopsis from leftover urls. Also extracted small summary text for each of movie. It will be shown in result page. Also extracted pictures URLs from movie pages in IMDB. Those pictures will be added to the individual movie page. Tried to add them in the function and flask program, but haven’t checked yet how this works.|
 |03/07|3|Pietari|Diagnosed and fixed an IndexError in extract-all-texts branch. Also fixed a NameError and encoding error.|
 |03/08|4|Pietari|Added informative text to the user interface. Removed tags from synopses. Made themes shown in search results and movie pages. Initially wrong themes were shown for the movies, which was a result of proper name removal having meddled with some of the <(/)synopsis> tags. I fixed the problem by modifying regex so that it also recognizes the broken tags.|
+|03/10|2|Sofia|Added stemming and exact match search options in the program.|
 |||||
 |||||
 |||||
