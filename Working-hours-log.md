@@ -57,6 +57,6 @@ Each time you work on the project, record the date, number of hours you worked, 
 |03/10|.5|Pietari|Fixed code so that it gets themes for all 250 movies|
 |03/10|2|Sofia|Started writing documentation. Tried to fix decoding issue, did not have time to finish.|
 |03/11|3|Sofia|Made a python program that can define the encode of the text in the file with chardet python library. Changed encode to the right ones in the main program. Fixed summary extraction issue. Added picture links to the data. Continued writing the documentation.|
-|||||
-|||||
+|03/10|1.5|Maria|Looked for and  fixed the issue with movie image not showing. (There are extra quotation marks in the file.) Show the image on the individual movie page.|
+
 |||||
