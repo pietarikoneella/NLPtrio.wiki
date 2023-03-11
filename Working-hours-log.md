@@ -55,6 +55,8 @@ Each time you work on the project, record the date, number of hours you worked, 
 |03/10|2|Maria|Adjusted layout, made a preliminary show more option for individual movie page, did some debugging.|
 |03/10|2|Maria|Found the reason for Boolean search not working and fixed it. Made highlighting work for searches with more than one search words as well as taking into account uppercase words.|
 |03/10|.5|Pietari|Fixed code so that it gets themes for all 250 movies|
+|03/10|2|Sofia|Started writing documentation. Tried to fix decoding issue, did not have time to finish.|
+|03/11|3|Sofia|Made a python program that can define the encode of the text in the file with chardet python library. Changed encode to the right ones in the main program. Fixed summary extraction issue. Added picture links to the data. Continued writing the documentation.|
 |||||
 |||||
 |||||
