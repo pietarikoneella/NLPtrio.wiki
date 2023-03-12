@@ -60,7 +60,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |03/11|1.5|Maria|Looked for and  fixed the issue with movie image not showing. (There are extra quotation marks in the file.) Show the image on the individual movie page.|
 |03/11|2|Maria|Made a bubble plot to better show the relevancy of a theme. Added this to the movie page. (For this I modified an example from matplotlib.pyplot documentation to serve our needs.) Added line breaks to plot labels to make them easier to read. Made highlighting of search words word boundary sensitive. |
 |03/11|2|Sofia|Extracted another photo links from IMDb with better quality photos. Made photos look better in the individual movie page. Continued writing the documentation.|
-|03/12|2.5|Sofia|Wrote the documentation. Added the instruction to the layouts.|
+|03/12|5|Sofia|Wrote the documentation. Added the instruction to the layouts. Added the documentation to the README.md file.|
 |||||
 |||||
 |||||
