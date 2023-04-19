@@ -62,7 +62,7 @@ Each time you work on the project, record the date, number of hours you worked, 
 |03/11|2|Sofia|Extracted another photo links from IMDb with better quality photos. Made photos look better in the individual movie page. Continued writing the documentation.|
 |03/12|5|Sofia|Wrote the documentation. Added the instruction to the layouts. Added the documentation to the README.md file.|
 |03/12|3.5|Maria|Fixed issues with highlighting search words in stemmed search. Added to the documentation. Fixed a typo. Modified the individual movie page so that movie themes are only shown in the bubble plot.|
-|||||
-|||||
+|04/18|1|Pietari|Worked on multiword boolean search. Communicated with group.|
+|04/19|8|Pietari|Enabled multiword search for both boolean and tf-idf search. Communicated with group. Removed "re" from requirements.txt. Added information about multiword search to the web page's instructions as well as the readme.|
 |||||
 
